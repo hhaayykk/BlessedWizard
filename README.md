@@ -4,7 +4,7 @@
 
 ⚠️ Gambling-style mechanics. **18+ only.** Ensure compliance with local laws and regulations.
 
----
+--- 
 
 Official website - [blessedwizard.site](https://www.blessedwizard.site)
 
